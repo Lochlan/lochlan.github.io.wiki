@@ -13,6 +13,7 @@ When including third-party code in your Sass project's source, consider "namespa
 - http://bensmithett.com/stop-using-so-many-sass-variables/
 - http://webdesign.tutsplus.com/articles/quick-tip-name-your-sass-variables-modularly--webdesign-13364
 - http://sachagreif.com/sass-color-variables/
+- http://www.vanseodesign.com/css/variable-organization-in-sass/
 
 **Other**
 - [Sass Reference: Variables](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variables_) 

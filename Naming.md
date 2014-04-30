@@ -12,3 +12,4 @@ Some characteristics of a good naming convention:
 # Links
 **Related articles**
 - http://tombarta.wordpress.com/2008/04/08/variable-names-matter/
+- http://c2.com/cgi/wiki?GoodVariableNames

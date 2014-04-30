@@ -9,5 +9,5 @@ Some characteristics of a good naming convention:
 - Self-Documenting
 - Semantic
 
-# Related Articles
+# Links
 http://tombarta.wordpress.com/2008/04/08/variable-names-matter/

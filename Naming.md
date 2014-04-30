@@ -10,4 +10,5 @@ Some characteristics of a good naming convention:
 - Semantic
 
 # Links
-http://tombarta.wordpress.com/2008/04/08/variable-names-matter/
+** Related articles **
+- http://tombarta.wordpress.com/2008/04/08/variable-names-matter/

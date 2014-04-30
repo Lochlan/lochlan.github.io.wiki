@@ -1,4 +1,8 @@
-[Sass variables](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variables_) should be named and structured carefully to aide future maintenance.
+Sass variables should be named and organized carefully to aide future maintenance.
+
+# Naming
+## Naming color variables
+Do you name the variables after a color, and element, a combination, or something else entirely?
 
 ## Namespacing
 When including third-party code in your Sass project's source, consider "namespacing" variables by prefixing them with a common string that represents your team or domain.  E.g. "$foo" becomes "$acme-foo".
@@ -11,4 +15,5 @@ When including third-party code in your Sass project's source, consider "namespa
 - http://sachagreif.com/sass-color-variables/
 
 **Other**
+- [Sass Reference: Variables](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#variables_) 
 - http://mvcss.github.io/

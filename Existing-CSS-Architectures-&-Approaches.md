@@ -21,7 +21,7 @@ OOCSS has two basic rules:
 
 Two problems with this approach are the lack of child selectors and "too many classes."
 
-Losing child selectors is hugely beneficial in that it eliminates 
+Losing child selectors is hugely beneficial in that it eliminates unpredictability.
 
 By separating structure and skin, and as a consequence of not having child selectors, OOCSS naturally lends itself to a style of markup whereby elements will have a lot of classes.  Although this isn't inherently problematic, elements with a lot of classes can be hard to detangle.
 

@@ -3,6 +3,7 @@ HTML is simple but cluttered.  Formatting markup in a more formalized and struct
 # General Guidelines
 - Make sure tags always have values for required attributes (e.g., making sure to use the `alt` attribute for iamge)
 - Never use the `style` attribute, always use a class instead.
+- Never use HTML comments, use template comments (for whatever template system is surely being used).
 
 # Organizing Start Tags
 Rule of thumb: single things get a single line, multiple things are separated into their own indented lines.

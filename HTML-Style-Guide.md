@@ -1,4 +1,4 @@
-Deliberate HTML style can make markup easier to read and more git-friendly.
+HTML is simple but cluttered.  Formatting markup in a more formalized and structured way can improve readability and [[make the code more git-friendly|Git-Friendly-Coding]].
 
 # General Guidelines
 - Make sure tags always have values for required attributes (e.g., making sure to use the `alt` attribute for iamge)
@@ -28,4 +28,38 @@ Start tags with two or more attributes get broken up into multiple lines.
     data-foo="bar"
     title="a popular search engine"
 >
+```
+
+# Blank Lines
+
+Blank lines are used to separate elements on the same hierarchical level and should never be used between indented lines.  E.g.,
+
+```HTML
+<section>
+    <header>
+        <h1>Hello, World!</h1>
+
+        <div>
+            <time>January 1, 1970</time>
+        </div>
+    </header>
+
+    <hr>
+
+    <div>
+        <h2>Three Stooges</h2>
+
+        <ul>
+            <li>Moe</li>
+
+            <li>Larry</li>
+
+            <li>Curly</li>
+        </ul>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus cursus in libero nec blandit.</p>
+
+        <p>Proin aliquet nec erat quis cursus. Ut sed neque tellus. In non nunc quis mi blandit fermentum. Fusce interdum purus ac metus porttitor, eu venenatis urna mattis.</p>
+    </div>
+</section>
 ```

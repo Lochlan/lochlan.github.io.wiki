@@ -33,7 +33,7 @@ Start tags with two or more attributes get broken up into multiple lines.
 
 # Blank Lines
 
-Blank lines are used to separate elements on the same hierarchical level and should never be used between indented lines.  E.g.,
+Blank lines can be optionally used to separate elements on the same hierarchical level, and should never be used between indented lines.  E.g.,
 
 ```HTML
 <section>

@@ -22,7 +22,7 @@ var foo = {
 
 Note that adding a key/value into the `foo` object is a one-line diff.
 
-### Don't do too much on one line
+## Don't do too much on one line
 
 Always remember that single-character changes are full-line changes.  Given something like this:
 ```HTML
@@ -71,7 +71,7 @@ var foo;
 var bar;
 var baz;
 ```
-#### JavaScript-specific aside:
+### JavaScript-specific aside:
 
 The single-var style in JavaScript probably became popular thanks to Douglas Crockford's seminal [JSLint](http://www.jslint.com/) tool, which yells at you if you don't do this.  From the JSLint site:
 > In languages with block scope, it is usually recommended that variables be declared at the site of first use. But because JavaScript does not have block scope, it is wiser to declare all of a function's variables at the top of the function. It is recommended that a single var statement be used per function.

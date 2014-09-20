@@ -51,12 +51,13 @@ Changing `qux_container-spicy` to `qux_container-mild` will diff the whole line.
         ...
 ```
 ...then we get a much more concise diff when working with this code.  This has two immediate benefits:
+
 1. It makes the history more readable, which is nice if unexciting.
-2. We drastically reduce the possibility of merge conflicts between two branches touching this element
+1. We drastically reduce the possibility of merge conflicts between two branches touching this element
 
 Excessive newlines will reduce readability at a certain point.  Determining when it's appropriate to use this style should be based on: the number of things on the line; the total character length of the line; and a best guess of how frequently this line will be altered. 
 
-### Embrace repeating keywords, don't avoid them with comma-separated lists
+## Embrace repeating keywords, don't avoid them with comma-separated lists
 
 For myself this really means "don't use the single-var style in JavaScript" although you can do similar things in other languages, such as C.  Given the following variable declarations, removing the last element or adding an element to the end will always be a two line diff:
 ```JavaScript

@@ -41,6 +41,11 @@ MAX_VALUE, i, item_count
 
 You will probably assume that these are a constant, a loop iterator, and a variable.  You might also guess they're all integers.  But these strings are valid names for a whole host of things in a huge number of languages.
 
+# Hard Naming Problems
+
+Deciding between options, settings, properties, configuration, preferences:
+http://stackoverflow.com/questions/2074384/options-settings-properties-configuration-preferences-when-and-why
+
 # Links
 **Related articles**
 - http://tombarta.wordpress.com/2008/04/08/variable-names-matter/

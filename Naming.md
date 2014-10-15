@@ -50,3 +50,4 @@ http://stackoverflow.com/questions/2074384/options-settings-properties-configura
 **Related articles**
 - http://tombarta.wordpress.com/2008/04/08/variable-names-matter/
 - http://c2.com/cgi/wiki?GoodVariableNames
+- http://blog.stephenwolfram.com/2010/10/the-poetry-of-function-naming/

@@ -72,6 +72,45 @@ makedeps/test.d: src/project.src
 
 The key here is to leverage the timestamp relationship between targets and prerequisites with `touch`.  This is most useful for build dependencies.
 
+# Makefile Best Practices
+
+## Standard Targets
+
+Having standard targets accross projects makes life much easier.
+
+A good place to start are [the GNU Coding Standards standard targets](http://www.gnu.org/prep/standards/html_node/Standard-Targets.html)—although if you're not writing a unix package in C these guidelines start to fall apart a bit.  The common targets I use are `all`, `build`, `clean`, `install` (for moving files to production on the deploy box), `lint`, and `test`.
+
+## Pattern Rules for Files
+
+Custom targets should depend on built files as their prerequisites, and those built files should have corresponding [pattern rules](https://www.gnu.org/software/make/manual/html_node/Pattern-Rules.html) with recipes that contain the commands for constructing the built file.  For example:
+
+```Make
+all: build/project.out
+
+build/%.out: src/%.src
+	foo-compiler $< --out $@
+```
+
+After the initial compilation make will only rebuild if src/project.src has a newer timestamp than build/project.out _or_ if build/project.out is deleted.
+
+Note the use of [automatic variables](https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html) to refer to the target and prerequisite values.  Also note that this rule is applicable for files of any name as long as they fit the pattern, thus the file rule is highly portable and only the prequities for a target need change to modify what files are being built.
+
+## Keep It Basic and Don't Supress Output
+
+One stylistic pattern I've seen more than once are recipes that suppress output but echo human-readable output that represents what's happening.
+
+```Make
+happy/happy.txt:
+	@ echo 'creating happy directory...'
+	@ mkdir -p happy
+	@ echo 'writing happy file...'
+	@ echo "happy happy joy joy" > happy/happy.txt
+```
+
+There's no doubt about it, this produces the most human-readable output.  It's very pretty versus the alternative.  But unless your build system is doing something extraordinarily short and simple, your output is probably flying by quickly during the build.  A human who wants to review that output is likely to get more information from the actual output of the commands entered than from your custom messages.  So not only is it simpler to let recipes remain unsupressed, it's more useful as well.
+
+If you dont want to see the recipe echoing [you can turn it off with the `--silent` flag](https://www.gnu.org/software/make/manual/html_node/Echoing.html#Echoing).
+
 # Highly Reusable Recipes
 
 For now these live here, although they probably belong elsewhere (perhaps in a repo).
@@ -129,28 +168,4 @@ Here are some tips for improving Makefile performance.  Run `make --debug` to se
 
 More here:
 Robert Mecklenburg, "[Improving the Performance of make](http://www.oreilly.com/openbook/make3/book/ch10.pdf)," in _Managing Projects with GNU Make, Third Edition_,  O’Reilly Media, Inc., November 2004.
-
-
-# Makefile Best Practices
-
-## Standard Targets
-
-Having standard targets accross projects makes life much easier.
-
-A good place to start are [the GNU Coding Standards standard targets](http://www.gnu.org/prep/standards/html_node/Standard-Targets.html)—although if you're not writing a unix package in C these guidelines start to fall apart a bit.  The common targets I use are `all`, `build`, `clean`, `install` (for moving files to production on the deploy box), `lint`, and `test`.
-
-## Pattern Rules for Files
-
-Custom targets should depend on built files as their prerequisites, and those built files should have corresponding [pattern rules](https://www.gnu.org/software/make/manual/html_node/Pattern-Rules.html) with recipes that contain the commands for constructing the built file.  For example:
-
-```Make
-all: build/project.out
-
-build/%.out: src/%.src
-	foo-compiler $< --out $@
-```
-
-After the initial compilation make will only rebuild if src/project.src has a newer timestamp than build/project.out _or_ if build/project.out is deleted.
-
-Note the use of [automatic variables](https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html) to refer to the target and prerequisite values.  Also note that this rule is applicable for files of any name as long as they fit the pattern, thus the file rule is highly portable and only the prequities for a target need change to modify what files are being built.
 

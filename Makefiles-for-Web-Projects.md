@@ -1,34 +1,26 @@
 # Makefiles for Everything!
 
-Just because Makefiles are intended for building C programs doesn't mean you can't use them to build other things!  This article will focus on Make as it pertains to web projects, although most of the information is applicable in any context where you want to do some sort of compilation.
+Makefiles are commonly used for building C programs but they are very useful for building web projects as well.  Make combines shell interaction with declarative programming constructs describing relationships between source code and built files.
 
 ## What's so Great about Make?
 
 Without considering alternatives, here are a few good things about Make:
 
-- Make has been around forever
+- Stable, mature API.
 
-    It's battle tested and has a stable API.  Using different versions rarely causes issues since basically nothing has changed in a decade.
+- Ubiquitous availability on both development machines and servers.
 
-- Make is ubiquitous
+- Make is very accessible, all you need is basic knowledge of how to use the shell.
 
-    Every Unix and Linux machine, including your deploy boxes, will have some version of Make pre-installed.
-
-- Make is simple and accessible
-
-    Recipes are run in the shell, so if you know how to run your build tools in the shell you know how to run them in your Makefile.  As long as you know to indent your recipes with tabs (this seems to frequently trip people up) it's pretty easy to rapidly construct a functional Makefile without really knowing what you're doing.
-
-- Make is language agnostic
-
-    Even though it's really made for C, the target-prerequisite-recipe abstraction is very flexible.  You get to set up arbitrary commands (recipes) for building your targets, and your targets can be dependent on whatever you need them to be.
+- Make is language agnostic.
 
 # How to Use Make
 
-Name a text file `Makefile`, make sure you use **tabs** and **not spaces** to indent recipes, and invoke from the shell with `make` to run the target at the top of the file
+Name a text file `Makefile`, make sure you use **tabs** (not spaces) to indent recipes, and run it in the shell with `make` to execute the target at the top of the file
 
-## The Simplest Way to `make`
+## Make for Beginners
 
-One simple way to organize a Makefile is to use it as a common interface for commands run in the shell, looking something like this:
+The simplest (and least efficient) way to build a makefile is to use it as a common interface for commands run in the shell, looking something like this:
 
 ```Make
 all:
@@ -38,9 +30,7 @@ test:
 	foo-test-runner project-test-settings.config
 ```
 
-It's awesome how this just works when you need it to, and sometimes this is what you want: a set of shell-scripts with a nice interface, basically.
-
-However, this is an inefficient way to set up a build system.  Running the above makefile will compile every single time, whether or not the source has changed.  Over a large number of builds this can become an enormous time sink.
+A common set of shell-scripts with a nice interface can be useful—although it's an inefficient way to compile, and a longer build process is better served with a smarter build step.
 
 ## Setting up Dependencies
 

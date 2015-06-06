@@ -2,7 +2,7 @@ Bad commit habits can make some things more difficult: merging, rebasing, review
 
 # General Tips
 
-- Never work on the same feature branch as someone else, always branch off develop or master.
+- Never work on the same feature branch as someone else, always make your own branch.
 
 - Be aware of active development on other feature branches to help avoid the possibility of nightmarish conflicts.  If you think somebody else might be working with a file and you want to do a large refactoring on it, make sure to coordinate.
 
@@ -10,8 +10,15 @@ Bad commit habits can make some things more difficult: merging, rebasing, review
 
 - Make each commit a cohesive "thought", big enough to encapsulate a meaningful change but small enough to understand quickly (as in, a few minutes).
 
-Standards
+# Standards
 
+## Committing
+
+- When moving a file, always start with a commit that does nothing but move the file.  Never move a file and edit it in the same commit.
+- Never commit a built file to the repo.
+- Work to make diffs lighter and history more digestible for everybody downstream, try not to add noise to version control history.
+
+## Writing commit messages
 - The first word should be a verb.  The most commonly used verbs are:
     - add
     - remove
@@ -20,23 +27,6 @@ Standards
     - fix
     - move
 - Use the present tense to describe the actions/tasks that are taken when applying the commit, per [the official recommendation](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project).
-
-# Squash commits for downstream changes to minimize diffs
-
-The natural extreme here is to squash all commits on a feature branch before merging, although the downside there is lost history—which can become a real headache if a bug was introduced within a massive and unreadable squashed über-commit, since squashing a branch removes our ability to `git bisect`.
-
-But even without going to that extreme (which, I should add, isn't by-itself unreasonable), some type of rebasing can be beneficial.  A common scenario:
-
-    Commit A: You make a change.
-    Commit B: You do some other stuff.
-    Commit C: You remove or modify the change you made in commit A.
-
-Instead of letting the "flip flop" live in git history you can remove it in two steps:
-
-1. `git rebase -i HEAD~4` and re-order the commits to A, C, B order.
-1. `git rebase -i HEAD~4` and squash C into A
-
-You've now rewritten history, resulting in new A' and B' commits, making the diffs lighter and history more digestible for everybody downstream!
 
 # Links
 

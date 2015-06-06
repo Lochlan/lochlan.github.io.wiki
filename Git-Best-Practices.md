@@ -1,26 +1,25 @@
-Bad commits can make everything more difficult: merging, rebasing, reviewing code, or even just traversing code history.  Life with git is easier when you practice good habits.
+Bad commit habits can make some things more difficult: merging, rebasing, reviewing code, and traversing code history.  Practice good habits to help avoid annoyance
 
 # General Tips
 
-- **Never work on the same feature branch as someone else.**
+- Never work on the same feature branch as someone else, always branch off develop or master.
 
-    If you want to work with an existing feature branch, either branch off of it or merge it into your own feature branch.
+- Be aware of active development on other feature branches to help avoid the possibility of nightmarish conflicts.  If you think somebody else might be working with a file and you want to do a large refactoring on it, make sure to coordinate.
 
-- **Be aware of active development on other feature branches.**
+- Don't commit just to back up work, make each commit mean something
 
-    Organization is the key to avoiding merge conflicts.  Keeping feature branches on-topic can help.
+- Make each commit a cohesive "thought", big enough to encapsulate a meaningful change but small enough to understand quickly (as in, a few minutes).
 
-- **Don't commit to back up work**
+Standards
 
-    The remote repo is a great way to back up your work, but that's not what git is for.  Scatterred diffs are harder to follow, so don't just `git commit` because it's 5 o'clock—make sure that every commit means something.
-
-- **Make each commit a cohesive "thought"**
-
-    Each commit should be as self-contained as possible: big enough to encapsulate a meaningful change, but not so big that there are too many changes to reasonably wrap your head around.  A good rule of thumb is to try to make commits that can be easily cherry-picked.  Being able to re-order or even remove commits is anothe good sign.
-
-- **Git commit messages should begin with a verb and use the present tense, to describe/reflect the action(s) taken when applying the commit.**
-
-    This is the [official recommendation](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project) and it's how git writes generated commit messages.
+- The first word should be a verb.  The most commonly used verbs are:
+    - add
+    - remove
+    - change
+    - upgrade
+    - fix
+    - move
+- Use the present tense to describe the actions/tasks that are taken when applying the commit, per [the official recommendation](http://git-scm.com/book/en/Distributed-Git-Contributing-to-a-Project).
 
 # Squash commits for downstream changes to minimize diffs
 

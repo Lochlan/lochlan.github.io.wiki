@@ -1,7 +1,3 @@
-A few guidelines:
-- Declare all variables at the top of a function to avoid hoisting-related issues.
-- Don't use the `onevar` style of variable declaration.  It isn't very git-friendly.
-
 # Links
 **Style guides**
 - http://javascript.crockford.com/code.html

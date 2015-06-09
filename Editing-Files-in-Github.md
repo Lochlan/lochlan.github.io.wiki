@@ -1,27 +1,37 @@
 Editing files in Github is easy, just **please make sure to do a pull request**.
 
-### The tl;dr version: click the edit button on your file in Github and open a pull request.
+#### The tl;dr version: click [the edit button](https://help.github.com/assets/images/help/repository/edit-file-edit-button.png) when viewing a file in Github and open a pull request.
 
-## Editing Files
+## Procedure
 
-1. Go to our development branch in Github, currently [located here in the release-v2 branch](https://github.com/ImpactFlow/impactflow/tree/release-v2)
+1. Find your file in the development branch in Github.
 
-1. Find your file.  Here are some good places to look for template files:
-    - Amplifier templates: [public/assets/javascripts/apps/user_dashboard_v2/home/templates/amplifier/messages](https://github.com/ImpactFlow/impactflow/tree/release-v2/public/assets/javascripts/apps/user_dashboard_v2/home/templates/amplifier/messages)
+    Here are some good places to look for template files:
 
-1. Click on the edit button: a pencil icon at the top of the file contents on the right side.  It is between the "Raw/Blame/History" buttons and a trash can.
+    - [list goes here]
 
-1. Edit your file.  (Note that the "preview changes" tab does not work.)
+1. Edit a file you're viewing by clicking on [the pencil icon edit button](https://help.github.com/assets/images/help/repository/edit-file-edit-button.png), near the top of the page on the right side. (Note that the preview tab won't work for some files.)
 
-1. Save your work but **please do not commit directly to the release-v2 branch**, please create a new branch and open a pull request.
+1. Save your work and **please do not commit directly to the branch**, create a new branch and open a pull request.
 
-1. Make a branch using this naming convention: "[Fix|Update] [the thing you fixed or updated]".  If you're closing an issue by doing this, feel free to add "closes ImpactFlow/impactflow_issues#[number]" to automatically close the issue  For example:
-    `Fix spelling error, closes ImpactFlow/impactflow_issues#1043`
+    Name your branch `dev/[some descriptive naming]`.  For example:
 
-1. Click the big green button ("Propose file change").  I think there's another screen for the pull request where you can describe changes, just click through the rest of the flow and you're done.
+    ```
+    dev/copy-edit-footer-template
+    ```
 
-## Code Review
+    Write your [commit message](https://help.github.com/assets/images/help/repository/create-commit-message.png) using the convention `[Add|Remove|Update|Fix] [subject]`.
 
-Someone who isn't the author of the changes will review the code.  Even if your change seems really simple and silly, please give another member of the team a chance to review it.
+    If your pull request closes an issue you can append your commit message with `closes [user]/[repo]#[number]` [to automatically close the issue](https://help.github.com/articles/closing-issues-via-commit-messages/).  For example:
 
-Thanks for reading through this!  If you need help or have any thoughts or suggestions please talk to a member of the engineering team.
+    ```
+    Fix spelling error, closes Lochlan/LochlanMcIntosh.com#2
+    ```
+
+1. Click the big green button ("Propose file change").
+
+**Note:** All pull requests are peer reviewed (even small changes), so please don't merge your changes if you have those powers.
+
+Github has [other ways of manipulating files](https://help.github.com/categories/manipulating-files/) if you need to make other kinds of changes.
+
+Please let someone know if you need help or if you have any thoughts or suggestions regarding this process.

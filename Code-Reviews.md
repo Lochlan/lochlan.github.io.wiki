@@ -1,3 +1,30 @@
+Reviewers are not assigned, do code reviews whenever you have a free moment and it makes sense to do one.
+
+When performing code review, please make sure that any changes meet at least these minimum standards:
+
+* If code behavior was changed, are there tests?
+* Do the tests make sense?
+* Do the tests pass?
+* Does the code pass our automated lint & style checkers?
+* Are variables, functions, classes, objects, and methods named clearly?
+* Is the code idiomatic for the language?
+* For clarity and ease of use, you can copy and paste the following template into GitHub comments, and check off each review item as you verify them. See [GitHub task lists](https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments).
+```
+    ### Code Review Checklist
+    - [ ] If code behavior was changed, are there tests?
+    - [ ] Do the tests make sense?
+    - [ ] Do the tests pass?
+    - [ ] Does the code pass our automated lint & style checkers?
+    - [ ] Are variables, functions, classes, objects, and methods named clearly?
+    - [ ] Is the code idiomatic for the language?
+```
+
+When the code review has been completed (the reviewer is finished making comments and the author is finished making changes) the reviewer can go ahead and merge the branch. Try to make sure that the code review has been open long enough that everyone on the team has had an opportunity to look at it.
+
+If your code has been unreviewed for more than a day, you are encouraged to ask someone to review it.  (And if someone asks you to review their code, you are required to review it.)
+
+Merging your own code is discouraged, but if your code has been unreviewed for more than 48 hours you are free to do so (but encouraged to ask someone else to review it).
+
 # As an Author
 
 * Always review your own code twice: before pushing and after making a pull request.

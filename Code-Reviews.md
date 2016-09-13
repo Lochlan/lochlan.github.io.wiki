@@ -33,6 +33,9 @@
 
 # As a Reviewer
 
+[Blaise Pascal](http://qz.com/778767/to-tell-someone-theyre-wrong-first-tell-them-how-theyre-right/):
+> When we wish to correct with advantage, and to show another that he errs, we must notice from what side he views the matter, for on that side it is usually true, and admit that truth to him, but reveal to him the side on which it is false. He is satisfied with that, for he sees that he was not mistaken, and that he only failed to see all sides. Now, no one is offended at not seeing everything; but one does not like to be mistaken, and that perhaps arises from the fact that man naturally cannot see everything, and that naturally he cannot err in the side he looks at, since the perceptions of our senses are always true.
+
 * Try to avoid reviewing code outside of the author's diff unless there's a good reason.  The author is not required to change any lines they did not touch.
 
 * Only reject a review or demand additional patches for incorrect or breaking changes.  Ask politely for all other changes.

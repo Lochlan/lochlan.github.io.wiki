@@ -8,7 +8,7 @@ I'm not sure what a "bungalow" style space is, but the other descriptors you use
 
 Unfortunately that company has gone away.  I don't know who occupies the space now, so I suppose it's possible that it still looks similar.
 
-One thing to note is that we moved into this office after a $6M round of funding.  Prior to this we were working out of [Hatch](https://hatchthefuture.org/), a coworking Space in NE Portland.  We had our own private room (maybe 20'x20' or so?) with a small meeting room on the side, which was quite luxurious compared to some of the of the other offerings at Hatch.  But since it was a bit cozy with all of us in the room at the same time (around 8 people), we mostly spread out in the coworking space, working out of "phone booths", on couches, or on big comfy chairs.  I mention this because I think a coworking space is a fairly typical setup for an early-stage startup, so you may want to consider that as one possible "authentic" option.  I don't necessarily think that's the only configuration, but it's one I'm familiar with.
+One thing to note is that we moved into this office after a $6M round of funding.  Prior to this we were working out of [Hatch](https://hatchthefuture.org/), a co-working Space in NE Portland.  We had our own private room (maybe 20'x20' or so?) with a small meeting room on the side, which was quite luxurious compared to some of the of the other offerings at Hatch.  But since it was a bit cozy with all of us in the room at the same time (around 8 people), we mostly spread out in the co-working space, working out of "phone booths", on couches, or on big comfy chairs.  I mention this because I think a co-working space is a fairly typical setup for an early-stage startup, so you may want to consider that as one possible "authentic" option.  I don't necessarily think that's the only configuration, but it's one I'm familiar with.
 
 # "Pictures of what people wear in the tech world in Portland"
 
@@ -33,7 +33,7 @@ Tech workers tend to dress very casually.  Leadership and sales will tend to wea
 
 ![Opal Hallway](https://s3.amazonaws.com/opal-marketing/website/images/careers-full-image-2.jpg)
 
-[Opal](http://workwithopal.com) is a startup in town I worked at for a bit over a year and have a good relationship with.  They did a $15M series B in 2017, so they're a bit bigger than a "just got seed funding" startup—_but_ it they have a office they'd be willing to let you use, which I think is very representive of a typical startup.  I e-mailed one of the co-founders (my former skip manager) and he seemed interested.  He said he would get some better photos together soon but for now you can find a handful of bad photos here: https://www.workwithopal.com/about/careers
+[Opal](http://workwithopal.com) is a startup in town I worked at for a bit over a year and have a good relationship with.  They did a $15M series B in 2017, so they're a bit bigger than a "just got seed funding" startup—_but_ they have an office they'd likely be willing to let you use, which I think is very representative of a typical startup.  I e-mailed one of the co-founders (my former skip manager) and he seemed interested.  He said he would get some better photos together soon but for now you can find a handful of bad photos here: https://www.workwithopal.com/about/careers
 
 # Other resources
 
